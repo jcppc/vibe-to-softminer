@@ -1,6 +1,6 @@
 # Vibe to Softminer
 
-This repository contains an agent skill and a small Python helper for recording agent activity as a process-mining CSV. The skill currently present is **Agent Inspector**: it asks an AI coding agent to record task runs and individual actions while work is in progress. The helper appends and validates the log rows; it does not automatically observe or intercept agent activity.
+This repository contains an agent skill and a small Python helper for recording agent activity as a process-mining CSV. The skill currently asks an AI coding agent to record task runs and individual actions while work is in progress. The helper appends and validates the log rows; it does not automatically observe or intercept agent activity.
 
 ## Repository contents
 
@@ -22,7 +22,7 @@ No third-party Python packages are needed by the CSV helper.
 
 See the [Installation Manual](INSTALLATION.md) for installing the skill and the [User Manual](USER_MANUAL.md) for logging a task.
 
-Typical use is to tell the agent to use Agent Inspector, choose a log location, and have it record a `run_started` event followed by start and outcome events for each action. By default, the skill uses `<workspace>/agent-inspector-logs/actions.csv`.
+Typical use is to tell the agent to use the skill, choose a log location, and have it record a `run_started` event followed by start and outcome events for each action. By default, the skill uses `<workspace>/agent-inspector-logs/actions.csv`.
 
 ## CSV fields
 

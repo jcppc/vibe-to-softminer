@@ -1,10 +1,10 @@
 # User Manual
 
-Agent Inspector records an agent's work as an append-only event log that can be imported into process-mining tools. It relies on the agent to log each action as it happens. It is not an automatic recorder.
+The skill records an agent's work as an append-only event log that can be imported into process-mining tools. It relies on the agent to log each action as it happens. It is not an automatic recorder.
 
 ## Start a logged task
 
-Ask the agent to use **Agent Inspector** while doing the task. You can specify a log file and a case ID; otherwise the defaults are:
+Ask the agent to use skill while doing the task. You can specify a log file and a case ID; otherwise the defaults are:
 
 - Log file: `<workspace>/agent-inspector-logs/actions.csv`
 - Case ID: the run ID (a unique ID for the task)

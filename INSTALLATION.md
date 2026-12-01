@@ -1,6 +1,6 @@
 # Installation Manual
 
-This manual installs the Agent Inspector skill included in this repository. The skill is instruction-driven: installing it makes its instructions available to an agent, but does not automatically intercept actions.
+This manual installs the skill included in this repository. The skill is instruction-driven: installing it makes its instructions available to an agent, but does not automatically intercept actions.
 
 ## Prerequisites
 
