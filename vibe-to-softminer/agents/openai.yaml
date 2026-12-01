@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Inspector"
+  short_description: "Collect agent activity logs for process mining"
+  default_prompt: "Use $agent-inspector to log actions to CSV with case IDs, activity names, start and end timestamps, and resource roles when known while completing my task."
